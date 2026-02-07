@@ -1,0 +1,57 @@
+h1{
+    color:blueviolet;
+    font-size: 36px;
+    font-style: italic;
+}
+.box-relative{
+    width: 260px;
+    height: 150px;
+    background-color: rgb(0, 255, 0);
+    position: relative;
+    top: 100px;
+    right: 30px;
+
+}
+.box{
+    background-color: blue;
+    width: 100px;
+    height: 100px;
+
+    position: relative;
+    z-index: 100;
+}
+.parent{
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    border: 2px solid black;
+    right: 200px;
+}
+body{
+   height: 2000px;
+    width: 4000px;
+}
+.box-fixed{
+    width: 150px;
+    height: 150px;
+    background-color: brown;
+    
+    position: fixed;
+    top: 0;
+    left: 100px;
+
+    z-index: 1000;
+}
+
+.box2{
+height: 200px;
+
+}
+.box-sticky{
+    height: 20px;
+    background-color: chocolate;
+
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
